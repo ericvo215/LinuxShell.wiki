@@ -1,5 +1,58 @@
 Welcome to the LinuxShell wiki!
 
+# Bash
+## Echo, Loops, Compare, Conditions, Arithmetic Operations
+`for n in {1..99..2}
+do 
+    echo $n
+done` (counting by 2)
+
+`read varname
+echo "Welcome $varname"` (echo an inputted name)
+
+`for n in {1..50}
+ do echo $n 
+done` (looping)
+
+`read x
+read y
+echo $((x+y))
+echo $((x-y))
+echo $((x*y))
+echo $((x/y))` (output operation results)
+
+`#!/bin/bash
+read x 
+read y 
+if (( $x > $y )); then
+    echo 'X is greater than Y'
+elif (( $x < $y )); then
+    echo 'X is less than Y'
+else 
+    echo 'X is equal to Y'
+fi` 
+
+`read x 
+if [[ $x == 'Y' || $x == 'y' ]]; then
+    echo "YES"
+elif [[ $x == 'N' || $x == 'n' ]]; then
+    echo "NO"
+fi`
+
+`read x 
+read y 
+read z 
+if [[ $x == $y && $x == $z ]]; then 
+    echo "EQUILATERAL"
+elif [[ $x != $y && $x != $z && $y != $z ]]; then
+    echo "SCALENE"
+else
+    echo "ISOSCELES"
+fi`
+
+`printf "%.3f" $(bc -il)`
+
+
 # Text Processing
 ## Cut
 `while read line
