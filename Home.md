@@ -2,3 +2,47 @@ Welcome to the LinuxShell wiki!
 
 # Text Processing
 ## Cut
+`while read line
+do
+    echo $line | cut -c3
+done` (print char pos. 3)
+
+`while read line
+do 
+    echo $line | cut -c2,7
+done`(print char pos. 2 and 7)
+
+`while read line
+do
+    echo $line | cut -c2-7
+done` (print char pos. 2 through 7)
+
+`while read line
+do
+    echo "$line" | cut -f -3
+done` (Delimited file. Print first three column)
+
+`while read line
+do
+    echo $line | cut -c13-
+done` (print pos. 13 to the end)
+
+`cut -d ' ' -f-3` (print first three word. Delimiter separated by ' ')
+
+## Head/Tail/TR
+`head -20` (print first 20)
+
+`head -c20` (print first 20 char)
+
+`head -22 | tail -11` (print char from 11-22 pos.)
+
+`tail -20`(print last 20)
+
+`tail -c20` (print last 20 char)
+
+`tr "()" "[]"` (Output the text with all parentheses and replaced with box brackets)
+
+`tr -d a-z` (Delete all the lowercase characters in the given block of text.)
+
+`tr -s ' '` (Replace all sequences of multiple spaces with just one space.)
+
