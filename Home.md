@@ -46,3 +46,16 @@ done` (print pos. 13 to the end)
 
 `tr -s ' '` (Replace all sequences of multiple spaces with just one space.)
 
+## Sort
+
+`sort`, `sort -n`, `sort -n -r`, `sort -rnk2 -t$'\t''`, `sort -nk2 -t$'\t'`, `sort -rnk2 -t$'|'`
+
+## Uniq
+
+`uniq`, `uniq -c | cut -b7-`, `uniq -ic|cut -c7-`, `uniq -u`
+
+## Paste
+
+`paste -d';' -s`, `paste -d';' - - -`, `tr '\n' '\t'`
+
+
