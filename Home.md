@@ -111,4 +111,46 @@ done` (print pos. 13 to the end)
 
 `paste -d';' -s`, `paste -d';' - - -`, `tr '\n' '\t'`
 
+# Arrays in Bash
+
+## Read, Slice, Filter, Concatenate, Display, Count, Remove
+
+`a=($(cat))
+echo ${a[@]}` (reads array)
+
+`arr=($(cat))
+echo ${arr[@]:3:5}` (sliced portion of the array)
+
+`arr=($(cat))
+total=("${arr[@]}" "${arr[@]}" "${arr[@]}")
+echo ${total[@]}` (Repeat an array 3 times)
+
+`a=($(cat))
+echo ${a[3]}` (Display element at index 3)
+
+`arr=($(cat))
+echo ${#arr[@]}` (Display how many elements in an array)
+
+`arr=($(cat))
+echo ${arr[@]/#[A-Z]/.}
+` (The first capital letter of each name has been replaced with a '.'
+
+`arr=($(cat))
+echo ${arr[@]/*[aA]*/}` (Output elements without 'a' or 'A')
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
