@@ -138,6 +138,14 @@ echo ${arr[@]/#[A-Z]/.}
 `arr=($(cat))
 echo ${arr[@]/*[aA]*/}` (Output elements without 'a' or 'A')
 
+# Grep, Sed, Awk
+
+`grep -iw -e "the" -e "that" -e "then" -e "those"` (output lines with at least one of the words)
+
+``
+
+
+
 
 
 
