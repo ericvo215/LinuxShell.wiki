@@ -142,7 +142,7 @@ echo ${arr[@]/*[aA]*/}` (Output elements without 'a' or 'A')
 
 `grep -iw -e "the" -e "that" -e "then" -e "those"` (output lines with at least one of the words)
 
-``
+`grep -iwv "that"` (display lines without 'that') 
 
 
 
